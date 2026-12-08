@@ -14,7 +14,7 @@ All text is in `data/content.ts`. Fill the TODOs there:
 - `manualRegressionCut`, `regressionCadence`, `aiTools` (the blanks from your CV)
 - project `repo` / `live` links and the certificate link
 
-Your CV is served from `public/resume.pdf` (replace the file to update it).
+Your CV is served from `public/CV_SDET_Pranav_Suryawanshi.pdf` (replace the file, or change `profile.resume` in `data/content.ts`).
 
 ## Contact form
 Copy `.env.example` to `.env.local` and set `NEXT_PUBLIC_FORMSPREE_ID` (free at formspree.io).
@@ -28,5 +28,5 @@ Push to GitHub, then import the repo on vercel.com. Every push redeploys.
 app/            layout, page, globals.css (Sunset colour tokens)
 components/     one file per section + ui/ helpers
 data/content.ts all site text from the CV
-public/         resume.pdf
+public/         CV PDF + project screenshots
 ```
