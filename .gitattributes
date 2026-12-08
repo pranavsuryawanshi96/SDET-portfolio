@@ -1,0 +1,8 @@
+# Normalise line endings so Windows and Linux/macOS commits match
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.pdf binary
+*.ico binary
