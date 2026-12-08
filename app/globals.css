@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+/* ===== V2 Sunset design tokens ===== */
+@theme {
+  --color-bg: #0F0A14;
+  --color-ink: #FFF1EA;      /* headings */
+  --color-ink-2: #E3C9C0;    /* body text */
+  --color-ink-3: #C9A89E;    /* small labels */
+  --color-orange: #F97316;   /* primary accent */
+  --color-peach: #FDBA74;    /* highlights, stats */
+  --color-pink: #EC4899;     /* gradient end, glow */
+  --color-terminal: #0A0610;
+  --color-tile: #1C0E1E;
+  --color-pass: #34D399;
+  --color-fail: #F87171;
+  --color-pending: #FBBF24;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), Inter, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  background: var(--color-bg);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+section[id] { scroll-margin-top: 96px; }
+
+:focus-visible { outline: 2px solid var(--color-peach); outline-offset: 2px; }
+
+@layer components {
+  .glass {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(251, 146, 60, 0.16);
+    border-radius: 20px;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  .text-gradient {
+    background: linear-gradient(90deg, var(--color-orange), var(--color-peach), var(--color-pink));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .btn-primary {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 48px; padding: 0 24px; border-radius: 12px;
+    background: linear-gradient(135deg, var(--color-orange), var(--color-pink));
+    color: #fff; font-weight: 600;
+    box-shadow: 0 0 30px rgba(236, 72, 153, 0.35);
+    transition: transform .2s, box-shadow .2s;
+  }
+  .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 0 40px rgba(236, 72, 153, 0.5); }
+  .btn-ghost {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    min-height: 48px; padding: 0 22px; border-radius: 12px;
+    border: 1px solid rgba(251, 146, 60, 0.3); color: var(--color-ink);
+    transition: background .2s, border-color .2s;
+  }
+  .btn-ghost:hover { background: rgba(251, 146, 60, 0.08); border-color: rgba(251, 146, 60, 0.5); }
+  .grid-bg {
+    background-image:
+      linear-gradient(rgba(251, 146, 60, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(251, 146, 60, 0.05) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+  .eyebrow {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--color-peach);
+  }
+}
