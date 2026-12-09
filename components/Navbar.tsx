@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import { Menu, X } from "lucide-react";
+import { Download, Menu, X } from "lucide-react";
 import { navLinks, profile } from "@/data/content";
 
 export default function Navbar() {
@@ -60,6 +60,9 @@ export default function Navbar() {
         </ul>
 
         <div className="flex items-center gap-2">
+          <a href={profile.resume} download className="btn-ghost hidden !min-h-11 !px-4 sm:inline-flex">
+            <Download size={16} /> Download CV
+          </a>
           <a href="#contact" className="btn-primary hidden !min-h-11 sm:inline-flex">
             Contact ↗
           </a>
@@ -90,6 +93,16 @@ export default function Navbar() {
                 </a>
               </li>
             ))}
+            <li className="mt-2 border-t border-orange/15 pt-3">
+              <a
+                href={profile.resume}
+                download
+                onClick={() => setOpen(false)}
+                className="btn-ghost w-full"
+              >
+                <Download size={18} /> Download CV
+              </a>
+            </li>
           </ul>
         </div>
       )}

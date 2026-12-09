@@ -36,7 +36,6 @@ export default function Hero() {
         </motion.p>
         <motion.div {...fade(0.4)} className="flex flex-wrap items-center gap-3">
           <a href="#projects" className="btn-primary">Explore my work</a>
-          <a href={profile.resume} download className="btn-ghost">Download resume</a>
           <a href={profile.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"
             className="glass flex h-12 w-12 items-center justify-center !rounded-xl hover:text-peach">
             <LinkedinIcon />

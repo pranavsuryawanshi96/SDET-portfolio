@@ -12,7 +12,12 @@ export const profile = {
   email: "pranavsuryawanshi61@gmail.com",
   linkedin: "https://linkedin.com/in/pranav-suryawanshi96",
   github: "https://github.com/pranavsuryawanshi96",
-  resume: "/CV_SDET_Pranav_Suryawanshi.pdf",
+  // CV is stored on Google Drive and served through app/resume/route.ts,
+  // which downloads it as CV_SDET_Pranav_Suryawanshi.pdf.
+  // To update the CV: Drive -> right-click file -> Manage versions -> Upload new version.
+  resume: "/resume",
+  resumeDriveId: "142NuWljlOp1f9C8rIH_bgHTOGtlXfo3v",
+  resumeFileName: "CV_SDET_Pranav_Suryawanshi.pdf",
   headline: ["Full-stack QA Automation Engineer"],
   intro:
     "I build reliable automation frameworks, validate complex application workflows, and integrate quality engineering into modern CI/CD pipelines.",

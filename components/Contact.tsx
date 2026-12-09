@@ -84,6 +84,9 @@ export default function Contact() {
         <h2 className="text-4xl font-bold leading-[1.05] tracking-tight md:text-5xl">
           Let&apos;s Build Quality Software Together.
         </h2>
+        <a href={profile.resume} download className="btn-ghost self-start">
+          <Download size={18} /> Download CV
+        </a>
         <ul className="flex flex-col gap-3 text-ink-2">
           <li>
             <a
@@ -114,9 +117,6 @@ export default function Contact() {
             </a>
           </li>
         </ul>
-        <a href={profile.resume} download className="btn-ghost self-start">
-          <Download size={18} /> Download CV
-        </a>
       </Reveal>
 
       <Reveal delay={0.1} className="min-w-0 flex-[1_1_460px]">
